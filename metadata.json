@@ -1,0 +1,6 @@
+{
+  "name": "SafeReach",
+  "description": "Personal safety, SOS alerting, automatic contact escalation, and multi-incident emergency dispatch operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
